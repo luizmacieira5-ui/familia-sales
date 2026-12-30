@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Família Sales — salgados e sobremesas por encomenda</title>
+  <meta name="description" content="Salgados, frango recheado e sobremesas por encomenda. Chame no WhatsApp.">
+  <script>
+    // Modo cena: só onde o navegador dá conta e a pessoa não pediu menos movimento. Senão, a página rola normal.
+    if (CSS.supports('animation-timeline: view()') && matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 520px)').matches) document.documentElement.classList.add('cenas');
+  </script>
+  <script type="module" crossorigin src="./assets/index-D4bt-ESU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CRRN2hTh.css">
+</head>
+<body>
+  <div class="palco" aria-hidden="true">
+    <div class="aquarela"></div>
+    <div class="feixe"></div>
+    <div class="poeira"></div>
+  </div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14a4 4 0 1 1 1.6-7.7 5 5 0 0 1 8.8 0A4 4 0 1 1 18 14v6H6zM6 17h12"/></svg>
+      Família Sales
+    </a>
+    <a class="botao pequeno" href="#encomenda">Encomendar</a>
+  </header>
+
+  <main>
+    <section class="abertura ativa" id="inicio">
+      <div class="quadro">
+      <div class="folha">
+        <div class="ilha">
+        <div class="cena">
+          <div class="camada">
+            <img class="prato" src="./img/prato-2000.webp" srcset="img/prato-1000.webp 1000w, img/prato-2000.webp 2000w, img/prato-4180.webp 4180w" sizes="(max-width: 760px) 150vw, 900px" width="4180" height="3336" fetchpriority="high" alt="Coxinhas douradas e crocantes em um prato de cerâmica">
+          </div>
+          <div class="luz"></div>
+          <div class="feixe"></div>
+          <div class="poeira"></div>
+        </div>
+        <div class="abertura-texto vidro">
+          <h1><span>Da coxinha</span> <span>à sobremesa</span></h1>
+          <p>Salgados, frango recheado e sobremesas por encomenda.</p>
+          <a class="botao" href="#cardapio">Ver cardápio e preços</a>
+        </div>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="costela">
+      <div class="quadro">
+      <div class="folha">
+        <div class="ilha">
+          <div class="cena">
+            <div class="camada"><img src="./img/costela.webp" decoding="async" alt="Coxinha de costela aberta, mostrando o recheio desfiado"></div>
+            <div class="luz"></div>
+            <div class="feixe"></div>
+          </div>
+          <div class="letras vidro">
+            <h2>Coxinha de costela</h2>
+            <p class="preco"><small>R$</small> 12,00</p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+      <div class="quadro">
+        <div class="trilho folha">
+          <h2 class="vidro">Nosso<br>cardápio</h2>
+          <article><div class="foto"><img decoding="async" src="./img/frango.webp" alt=""></div><div class="legenda vidro"><h3>Coxinha de frango</h3><p><small>R$</small> 10,00</p></div></article>
+          <article><div class="foto"><img decoding="async" src="./img/kibe.webp" alt=""></div><div class="legenda vidro"><h3>Kibe</h3><p><small>R$</small> 10,00</p></div></article>
+          <article><div class="foto"><img decoding="async" src="./img/enroladinho.webp" alt=""></div><div class="legenda vidro"><h3>Enroladinho de salsicha</h3><p><small>R$</small> 10,00</p></div></article>
+          <article><div class="foto"><img decoding="async" src="./img/aipim.webp" alt=""></div><div class="legenda vidro"><h3>Bolinho de aipim com carne</h3><p><small>R$</small> 10,00</p></div></article>
+          <article><div class="foto"><img decoding="async" src="./img/costela.webp" alt=""></div><div class="legenda vidro"><h3>Coxinha de costela</h3><p><small>R$</small> 12,00</p></div></article>
+          <article><div class="foto"><img decoding="async" src="./img/empada.webp" alt=""></div><div class="legenda vidro"><h3>Empadinhas</h3><p><small>R$</small> 7,00</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="encomenda" id="encomenda">
+      <div class="quadro">
+      <div class="folha">
+        <div class="vidro">
+          <h2>Monte sua encomenda</h2>
+          <p>Escolha as quantidades e envie a lista pronta pelo WhatsApp.</p>
+        </div>
+        <form class="vidro" id="pedido">
+          <ul id="itens"></ul>
+          <p class="total">Total estimado <output id="total" aria-live="polite">R$ 0,00</output></p>
+          <fieldset>
+            <legend>Enviar para</legend>
+            <label><input type="radio" name="contato" value="5527997382805" checked> Cristiane</label>
+            <label><input type="radio" name="contato" value="5527998231548"> Aline</label>
+            <label><input type="radio" name="contato" value="5527997744039"> Nelson</label>
+          </fieldset>
+          <a class="botao" id="enviar" target="_blank" rel="noopener">Abrir no WhatsApp</a>
+        </form>
+      </div>
+      </div>
+    </section>
+
+    <section class="alem">
+      <div class="quadro">
+      <div class="folha">
+        <div class="vidro">
+          <h2><span class="linha">Frango recheado</span> <span class="linha">e sobremesas</span></h2>
+          <p>Também por encomenda. Pergunte os sabores e os valores no WhatsApp.</p>
+          <a class="botao" href="#contato">Consultar</a>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="cozinha">
+      <div class="quadro">
+      <div class="folha">
+        <figure class="retrato"><img src="./img/chef.webp" decoding="async" alt="Cozinheira da Família Sales, de chapéu de chef"></figure>
+        <h2 class="vidro">Feito por encomenda, com o nome da família.</h2>
+      </div>
+      </div>
+    </section>
+
+    <section class="passos">
+      <div class="quadro">
+      <div class="folha vidro">
+        <h2>Como pedir</h2>
+        <ol>
+          <li><strong>Escolha</strong> os salgados no cardápio.</li>
+          <li><strong>Chame</strong> no WhatsApp e envie sua lista.</li>
+          <li><strong>Combine</strong> a data e os detalhes da encomenda.</li>
+        </ol>
+      </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="quadro">
+      <div class="folha">
+        <h2 class="vidro">Faça já sua encomenda!</h2>
+        <ul>
+          <li><a class="vidro" href="https://wa.me/5527997382805" target="_blank" rel="noopener"><span>Cristiane</span><b>(27) 99738-2805</b></a></li>
+          <li><a class="vidro" href="https://wa.me/5527998231548" target="_blank" rel="noopener"><span>Aline</span><b>(27) 99823-1548</b></a></li>
+          <li><a class="vidro" href="https://wa.me/5527997744039" target="_blank" rel="noopener"><span>Nelson</span><b>(27) 99774-4039</b></a></li>
+        </ul>
+      </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
